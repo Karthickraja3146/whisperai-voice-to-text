@@ -1,0 +1,24 @@
+# ── Python / Backend ───────────────────────────────────────
+backend/venv/
+backend/uploads/
+backend/results/
+__pycache__/
+*.py[cod]
+*.pyo
+
+# ── Whisper model (1.5 GB — too large for git) ──────────────
+medium.pt
+*.pt
+*.pth
+*.bin
+
+# ── Node / Frontend ─────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ── OS / Editor ─────────────────────────────────────────────
+.DS_Store
+.env
+.env.*
+*.log
